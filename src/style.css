@@ -1,0 +1,313 @@
+.edoc-plugin-eyebrow {
+  margin: 0 0 4px;
+  color: var(--color-accent);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+.edoc-openapi {
+  display: grid;
+  gap: var(--spacing-4);
+  margin: var(--spacing-6) 0;
+  padding: var(--spacing-5);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-md);
+  background: var(--surface-panel);
+  box-shadow: var(--shadow-soft);
+}
+
+.edoc-openapi__header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--spacing-4);
+}
+
+.edoc-openapi__header h2 {
+  margin: 0;
+}
+
+.edoc-openapi__version {
+  margin: 4px 0 0;
+  color: var(--color-muted);
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.edoc-openapi__search {
+  display: grid;
+  gap: 6px;
+}
+
+.edoc-openapi__search span {
+  color: var(--color-muted);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+.edoc-openapi__search input {
+  min-height: 38px;
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-sm);
+  padding: 0 12px;
+  background: var(--surface-control);
+  color: var(--color-text);
+  font: inherit;
+  font-size: 14px;
+}
+
+.edoc-openapi__operations {
+  display: grid;
+  gap: var(--spacing-3);
+}
+
+.edoc-openapi__groups {
+  display: grid;
+  gap: var(--spacing-5);
+}
+
+.edoc-openapi__group {
+  display: grid;
+  gap: var(--spacing-3);
+}
+
+.edoc-openapi__group > h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  color: var(--color-text);
+  font-size: 16px;
+}
+
+.edoc-openapi__group > h3 span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 22px;
+  height: 22px;
+  border: 1px solid var(--color-line);
+  border-radius: 999px;
+  color: var(--color-muted);
+  font-size: 12px;
+  line-height: 1;
+}
+
+.edoc-openapi__operation {
+  display: grid;
+  gap: var(--spacing-2);
+  padding: var(--spacing-4);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-sm);
+  background: var(--surface-panel-soft);
+}
+
+.edoc-openapi__operation h4,
+.edoc-openapi__operation p {
+  margin: 0;
+}
+
+.edoc-openapi__operation h4 {
+  font-size: 15px;
+}
+
+.edoc-openapi__operation-id {
+  width: fit-content;
+  color: var(--color-muted);
+}
+
+.edoc-openapi__route {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.edoc-openapi__route span {
+  min-width: 56px;
+  border-radius: var(--radius-sm);
+  padding: 4px 8px;
+  background: var(--badge-primary-bg);
+  color: var(--badge-primary-color);
+  font-size: 12px;
+  font-weight: 800;
+  line-height: 1;
+  text-align: center;
+}
+
+.edoc-openapi__route span[data-method="post"] {
+  background: #eef8f1;
+  color: #1d6b36;
+}
+
+.edoc-openapi__route span[data-method="put"],
+.edoc-openapi__route span[data-method="patch"] {
+  background: #fff4dc;
+  color: #75530c;
+}
+
+.edoc-openapi__route span[data-method="delete"] {
+  background: var(--color-danger-bg);
+  color: var(--color-danger);
+}
+
+.edoc-openapi__tags {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.edoc-openapi__tags small {
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-sm);
+  padding: 2px 7px;
+  color: var(--color-muted);
+  line-height: 1.4;
+}
+
+.edoc-openapi__details {
+  margin-top: var(--spacing-2);
+  border-top: 1px solid var(--color-line);
+  padding-top: var(--spacing-3);
+}
+
+.edoc-openapi__details summary {
+  width: fit-content;
+  color: var(--color-muted);
+  font-size: 13px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.edoc-openapi__details-content {
+  display: grid;
+  gap: var(--spacing-4);
+  margin-top: var(--spacing-3);
+}
+
+.edoc-openapi__subsection {
+  display: grid;
+  gap: var(--spacing-2);
+}
+
+.edoc-openapi__subsection h5 {
+  margin: 0;
+  color: var(--color-text);
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.edoc-openapi__subsection p {
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.edoc-openapi__table-wrap {
+  overflow: auto;
+}
+
+.edoc-openapi__table {
+  width: 100%;
+  min-width: 560px;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.edoc-openapi__table th,
+.edoc-openapi__table td {
+  padding: 8px 10px;
+  border: 1px solid var(--color-line);
+  text-align: left;
+  vertical-align: top;
+}
+
+.edoc-openapi__table th {
+  background: var(--surface-panel);
+  font-weight: 800;
+}
+
+.edoc-openapi__table td strong {
+  display: block;
+  margin-top: 4px;
+  color: var(--color-danger);
+  font-size: 11px;
+  text-transform: uppercase;
+}
+
+.edoc-openapi__media,
+.edoc-openapi__responses {
+  display: grid;
+  gap: 8px;
+}
+
+.edoc-openapi__media-item,
+.edoc-openapi__response {
+  display: grid;
+  gap: 6px;
+  padding: var(--spacing-3);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-sm);
+  background: var(--surface-panel);
+}
+
+.edoc-openapi__response > div:first-child {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.edoc-openapi__response > div:first-child span {
+  color: var(--color-muted);
+  font-size: 13px;
+}
+
+.edoc-openapi__schema {
+  display: grid;
+  gap: 5px;
+  color: var(--color-muted);
+  font-size: 13px;
+}
+
+.edoc-openapi__schema > span {
+  color: var(--color-text);
+  font-weight: 700;
+}
+
+.edoc-openapi__schema p,
+.edoc-openapi__schema ul {
+  margin: 0;
+}
+
+.edoc-openapi__schema ul {
+  display: grid;
+  gap: 3px;
+  padding: 0;
+  list-style: none;
+}
+
+.edoc-openapi__schema li {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.edoc-openapi__empty {
+  margin: 0;
+  color: var(--color-muted);
+}
+
+.edoc-openapi__error {
+  margin: 0;
+  border: 1px solid var(--color-danger);
+  border-radius: var(--radius-sm);
+  padding: var(--spacing-3);
+  background: var(--color-danger-bg);
+  color: var(--color-danger);
+}
